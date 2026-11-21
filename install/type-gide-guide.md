@@ -15,7 +15,6 @@ An instructional document that teaches how to accomplish a specific task or unde
 |----------|-------|
 | Tag | `#gide/guide` |
 | Location | `Mesh/Types/Guides/` (simple), `Mesh/Guides/(Guide) Name/` (multi-page) |
-| Archive | `Mesh/Archive/Guides/` |
 | Naming | Simple: `(Guide) NNN [Name].md` / Multi-page: `(Guide) Name . Section.md` |
 | Numbering | `flint helper type newnumber Guide` (simple only) |
 
