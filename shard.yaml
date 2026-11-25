@@ -12,10 +12,6 @@ dependencies:
 types:
   - Guide
 
-install:
-  - source: inst-gide-dashboard.md
-    dest: Mesh/(Dashboard) Guides.md
-    mode: once
 folders:
   - Mesh/Types/Guides/
   - Mesh/Guides/

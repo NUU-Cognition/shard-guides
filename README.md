@@ -18,7 +18,7 @@ Shards/(Dev) Guides/
     tmp-gide-root-v0.1.md      # Multi-page guide root
     tmp-gide-section-v0.1.md   # Sub-guide section
   install/
-    (Dashboard) Guides.md      # DataviewJS dashboard
+    type-gide-guide.md         # Type definition
 ```
 
 ## Guide Types
